@@ -6,6 +6,6 @@ Este repositório contém todos os projetos práticos desenvolvidos durante o m�
 
 | Exercício | Branch | Descrição | Status |
 | :--- | :--- | :--- | :--- |
-| **Exercício 1** | [`exercicio-1/hello-world`](https://github.com/talitatech/hello_world-/tree/exercicio-1/hello-world) | Primeiro endpoint `GET /hello-world` que retorna `"Hello World!!!"`. | ✅ Concluído |
+| **Exercício 1** | [`exercicio-1/hello-world`](https://github.com/talitatech/hello_world-/tree/exercicio-1/hello-world) | Primeiro endpoint `GET /hello-world` que retorna `"Hello World!!!"` - `http://localhost:8080/hello-world` | ✅ Concluído |
 
 > 💡 **Como usar:** Clique no link da **Branch** para ver o código-fonte completo de cada exercício.
